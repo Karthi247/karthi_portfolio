@@ -13,6 +13,7 @@ export const skillGroups = [
   { title: "Backend", skills: ["Java", "Spring Boot", "Spring MVC", "Spring Security", "Hibernate / JPA", "REST APIs", "Microservices"] },
   { title: "Frontend", skills: ["React.js", "JavaScript", "HTML5", "CSS3", "Bootstrap"] },
   { title: "Database", skills: ["MySQL", "SQL", "Database Design"] },
+  { title: "Testing", skills: ["Selenium WebDriver", "NextNG","Junit5","Postman","API Testing"]},
   { title: "Tools & DevOps", skills: ["Git", "GitHub", "Maven", "Docker", "Jenkins", "GitHub Actions", "Linux"] },
   { title: "Cloud", skills: ["AWS EC2", "AWS RDS", "AWS S3", "VPC", "IAM", "Lambda", "API Gateway", "CloudWatch"] },
 ];
